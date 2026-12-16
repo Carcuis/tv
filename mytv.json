@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0.253",
-  "syncAt": 1797397588965,
+  "version": "3.1.0.254",
+  "syncAt": 1797398138638,
   "syncFrom": "myAndroid",
   "description": null,
   "configs": {
@@ -23,6 +23,7 @@
     "debugShowVideoPlayerMetadata": false,
     "debugShowLayoutGrids": false,
     "iptvSourceCacheTime": 3600000,
+    "iptvSourceLoadTimeout": 0,
     "iptvSourceCurrentIdx": null,
     "iptvSourceList": {
       "value": [
@@ -282,6 +283,15 @@
     "uiShowEpgProgrammeProgress": true,
     "uiShowEpgProgrammePermanentProgress": false,
     "uiShowReplayBadge": true,
+    "uiVideoTagStyle": "BADGE",
+    "uiVideoTagSize": "LARGE",
+    "uiVideoTagBadgeUrl": "https://streambridge-studio-markers.vercel.app/badges-noframe.json",
+    "uiVideoTagShowResolution": true,
+    "uiVideoTagShowDynamicRange": true,
+    "uiVideoTagShowVideoCodec": true,
+    "uiVideoTagShowFrameRate": true,
+    "uiVideoTagShowAudioFormat": true,
+    "uiVideoTagShowChannels": true,
     "uiShowChannelLogo": true,
     "uiShowChannelPreview": true,
     "channelPreviewParallelCount": 1,
@@ -404,7 +414,6 @@
     "videoPlayerSkipMultipleFramesOnSameVSync": true,
     "videoPlayerFitFrameRate": false,
     "videoPlayerFrameRateFallback": "SYSTEM_DEFAULT",
-    "videoPlayerApplyBetterDetection": true,
     "videoPlayerExtractHeaderFromLink": false,
     "videoPlayerDecoderConfig": 0,
     "videoPlayerDecoderConfigRegexList": {
@@ -436,6 +445,12 @@
     "cloudSyncWebDavUrl": "",
     "cloudSyncWebDavUsername": "",
     "cloudSyncWebDavPassword": "",
+    "cloudSyncSmbUrl": "",
+    "cloudSyncSmbUsername": "",
+    "cloudSyncSmbPassword": "",
+    "cloudSyncFtpUrl": "",
+    "cloudSyncFtpUsername": "",
+    "cloudSyncFtpPassword": "",
     "networkRetryCount": 5,
     "networkRetryInterval": 2000,
     "classicPanelLastSelectedGroupName": "央视"
