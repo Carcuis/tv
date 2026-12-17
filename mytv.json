@@ -1,6 +1,6 @@
 {
-  "version": "3.1.0.254",
-  "syncAt": 1797398138638,
+  "version": "3.1.0.255",
+  "syncAt": 1797515904267,
   "syncFrom": "myAndroid",
   "description": null,
   "configs": {
@@ -68,7 +68,7 @@
           "autoRefresh": 0
         },
         {
-          "name": "YSP-Live",
+          "name": "YSP-Live Py",
           "url": "http://127.0.0.1:8767/all.m3u",
           "sourceType": 0,
           "aggregateSources": [],
@@ -77,7 +77,27 @@
           "password": null,
           "format": null,
           "transformJs": null,
-          "protocol": null,
+          "protocol": "auto",
+          "port": null,
+          "httpUserAgent": null,
+          "httpHeaders": null,
+          "httpProxy": null,
+          "epg": null,
+          "disableChannelPreview": false,
+          "disableDelayDetection": false,
+          "autoRefresh": 0
+        },
+        {
+          "name": "YSP-Live JS",
+          "url": "http://127.0.0.1:8769/all.m3u",
+          "sourceType": 0,
+          "aggregateSources": [],
+          "mac": null,
+          "userName": null,
+          "password": null,
+          "format": null,
+          "transformJs": null,
+          "protocol": "auto",
           "port": null,
           "httpUserAgent": null,
           "httpHeaders": null,
@@ -212,7 +232,25 @@
     "pythonServiceList": {
       "value": [
         {
-          "id": "py_8e87387364c0",
+          "id": "js_9ba03660c57c",
+          "name": "YSP-Live",
+          "enabled": true,
+          "language": "js",
+          "port": 8769,
+          "lanShare": false,
+          "codeSource": 0,
+          "codeUrl": "https://garysclub.sharewithyou.dpdns.org/ysp-live/ysp-live-v20261203.js",
+          "httpUserAgent": "",
+          "httpProxy": "",
+          "refreshIntervalHours": 24,
+          "extraArgs": "",
+          "envVars": "",
+          "autoRestart": true,
+          "lastFetchedAt": 1797516112798,
+          "updatedAt": 1797516112779
+        },
+        {
+          "id": "py_cd7a0feafd15",
           "name": "YSP-Live",
           "enabled": true,
           "language": "python",
@@ -226,8 +264,8 @@
           "extraArgs": "",
           "envVars": "",
           "autoRestart": true,
-          "lastFetchedAt": 1797396977634,
-          "updatedAt": 1797396958776
+          "lastFetchedAt": 1797516187005,
+          "updatedAt": 1797516167210
         }
       ]
     },
@@ -371,7 +409,7 @@
     "webViewLoadImage": true,
     "webViewLayerAccel": 1,
     "videoPlayerBufferTime": 0,
-    "videoPlayerStallRetryTimeout": 0,
+    "videoPlayerStallRetryTimeout": 5000,
     "videoPlayerRealTimeASR": null,
     "videoPlayerASRModel": null,
     "videoPlayerASRTranslationEngine": null,
@@ -406,6 +444,16 @@
     "videoPlayerASRAliyunApiKey": null,
     "videoPlayerASRAliyunEndpoint": null,
     "videoPlayerASRSonioxApiKey": null,
+    "videoPlayerASRStepFunApiKey": null,
+    "videoPlayerASRStepFunEndpoint": null,
+    "videoPlayerASRStepFunModel": null,
+    "videoPlayerASRTranscribeApiKey": null,
+    "videoPlayerASRTranscribeEndpoint": null,
+    "videoPlayerASRTranscribeModel": null,
+    "videoPlayerASRCloudLlmApiKey": null,
+    "videoPlayerASRCloudLlmEndpoint": null,
+    "videoPlayerASRCloudLlmModel": null,
+    "videoPlayerASRCloudLlmProtocol": null,
     "videoPlayerDisplayMode": "SIXTEEN_NINE",
     "videoPlayerForceSoftDecode": null,
     "videoPlayerStopPreviousMediaItem": false,
